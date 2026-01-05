@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "Margherita",
+    "price": 12,
+    "ingredients": ["tomato sauce", "mozzarella", "fresh basil"],
+    "description": "The classic Neapolitan pizza with San Marzano tomatoes, fresh mozzarella, and aromatic basil leaves.",
+    "imageUrl": "/pizzas/margherita.jpg",
+    "category": "classic",
+    "isVegetarian": true
+  },
+  {
+    "id": "2",
+    "name": "Pepperoni",
+    "price": 14,
+    "ingredients": ["tomato sauce", "mozzarella", "pepperoni"],
+    "description": "America's favorite with spicy pepperoni slices and stretchy mozzarella cheese.",
+    "imageUrl": "/pizzas/pepperoni.jpg",
+    "category": "classic",
+    "isVegetarian": false
+  },
+  {
+    "id": "3",
+    "name": "Quattro Formaggi",
+    "price": 16,
+    "ingredients": ["mozzarella", "gorgonzola", "parmesan", "fontina"],
+    "description": "A cheese lover's dream featuring four Italian cheeses melted to perfection.",
+    "imageUrl": "/pizzas/quattro-formaggi.jpg",
+    "category": "specialty",
+    "isVegetarian": true
+  },
+  {
+    "id": "4",
+    "name": "Diavola",
+    "price": 15,
+    "ingredients": ["tomato sauce", "mozzarella", "spicy salami", "chili flakes"],
+    "description": "For those who like it hot! Spicy salami with a kick of chili.",
+    "imageUrl": "/pizzas/diavola.jpg",
+    "category": "specialty",
+    "isVegetarian": false
+  },
+  {
+    "id": "5",
+    "name": "Vegetariana",
+    "price": 14,
+    "ingredients": ["tomato sauce", "mozzarella", "bell peppers", "mushrooms", "olives", "artichokes"],
+    "description": "A garden-fresh celebration with roasted vegetables and herbs.",
+    "imageUrl": "/pizzas/vegetariana.jpg",
+    "category": "vegetarian",
+    "isVegetarian": true
+  },
+  {
+    "id": "6",
+    "name": "Prosciutto e Funghi",
+    "price": 17,
+    "ingredients": ["tomato sauce", "mozzarella", "prosciutto", "mushrooms"],
+    "description": "Italian cured ham paired with earthy mushrooms on a tomato base.",
+    "imageUrl": "/pizzas/prosciutto-funghi.jpg",
+    "category": "classic",
+    "isVegetarian": false
+  },
+  {
+    "id": "7",
+    "name": "Capricciosa",
+    "price": 18,
+    "ingredients": ["tomato sauce", "mozzarella", "ham", "mushrooms", "artichokes", "olives"],
+    "description": "A rich combination of flavors with ham, mushrooms, artichokes, and olives.",
+    "imageUrl": "/pizzas/capricciosa.jpg",
+    "category": "specialty",
+    "isVegetarian": false
+  },
+  {
+    "id": "8",
+    "name": "Marinara",
+    "price": 10,
+    "ingredients": ["tomato sauce", "garlic", "oregano", "olive oil"],
+    "description": "The original pizza - simple, vegan, and bursting with garlic flavor.",
+    "imageUrl": "/pizzas/marinara.jpg",
+    "category": "classic",
+    "isVegetarian": true
+  }
+]
