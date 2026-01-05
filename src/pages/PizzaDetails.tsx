@@ -11,6 +11,7 @@ const PizzaDetails = () => {
   const navigate = useNavigate();
   const { pizzas, dispatch } = usePizza();
   const [quantity, setQuantity] = useState(1);
+  const [imageError, setImageError] = useState(false);
 
   const pizza = pizzas.find((p) => p.id === id);
 
@@ -54,8 +55,19 @@ const PizzaDetails = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Image */}
           <div className="relative">
-            <div className="aspect-square rounded-2xl bg-gradient-to-br from-primary/10 to-accent/10 flex items-center justify-center border border-border">
-              <span className="text-9xl">🍕</span>
+            <div className="aspect-square rounded-2xl overflow-hidden border border-border bg-gradient-to-br from-primary/10 to-accent/10">
+              {!imageError ? (
+                <img
+                  src={pizza.imageUrl}
+                  alt={pizza.name}
+                  className="w-full h-full object-cover"
+                  onError={() => setImageError(true)}
+                />
+              ) : (
+                <div className="w-full h-full flex items-center justify-center">
+                  <span className="text-9xl">🍕</span>
+                </div>
+              )}
             </div>
 
             {/* Badges */}
@@ -79,7 +91,7 @@ const PizzaDetails = () => {
               <p className="text-3xl font-bold text-primary">${pizza.price}</p>
             </div>
 
-            <p className="text-muted-foreground text-lg leading-relaxed">
+            <p className="text-muted-foreground text-lg leading-relaxed break-words">
               {pizza.description}
             </p>
 

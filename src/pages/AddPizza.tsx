@@ -50,6 +50,7 @@ const AddPizza = () => {
 
   const form = useForm<PizzaFormData>({
     resolver: zodResolver(pizzaSchema),
+    mode: 'onBlur',
     defaultValues: {
       name: '',
       price: 0,

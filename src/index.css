@@ -77,10 +77,12 @@
 @layer components {
   .pizza-card {
     @apply bg-card rounded-xl border border-border shadow-sm transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+    min-height: 0;
   }
 
   .pizza-card-image {
-    @apply w-full h-48 object-cover rounded-t-xl bg-gradient-to-br from-primary/10 to-accent/10;
+    @apply w-full h-52 object-cover rounded-t-xl bg-gradient-to-br from-primary/10 to-accent/10;
+    flex-shrink: 0;
   }
 
   .btn-primary {

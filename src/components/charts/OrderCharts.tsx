@@ -38,13 +38,28 @@ const OrderCharts = () => {
     fullName: pizza.name,
   }));
 
-  const CustomTooltip = ({ active, payload }: any) => {
+  interface TooltipProps {
+    active?: boolean;
+    payload?: Array<{
+      value: number;
+      payload: {
+        name: string;
+        fullName?: string;
+        price?: number;
+      };
+    }>;
+  }
+
+  const CustomTooltip = ({ active, payload }: TooltipProps) => {
     if (active && payload && payload.length) {
+      const data = payload[0];
       return (
         <div className="bg-card border border-border rounded-lg p-2 shadow-lg">
-          <p className="font-medium text-sm">{payload[0].payload.fullName || payload[0].payload.name}</p>
+          <p className="font-medium text-sm">
+            {data.payload.fullName || data.payload.name}
+          </p>
           <p className="text-primary text-sm font-semibold">
-            ${payload[0].value.toFixed(2)}
+            ${data.value.toFixed(2)}
           </p>
         </div>
       );
